@@ -1,14 +1,13 @@
 # 不许起飞! / NoTopping!
 
+<img width="1600" height="1600" alt="六花拿Windows版禁和弹出emoji" src="https://github.com/user-attachments/assets/0000a832-f471-42ce-9fed-3f7b6657e978" />
 适配 **澎湃 OS 3 / HyperOS 3及以上** 的 LSPosed 模块，用来控制“点击状态栏回到顶部”。
 
 本工程使用 **libxposed API 101（legacy API）**，面向 LSPosed **2.0.1（7639）/ API 101** 及更新版本。它**不是** API 102 模块，也不是旧式 XposedBridge 82/93 模块。
 
 - 包名：`ras.notopping.lock`
 - 应用名：不许起飞!（English: NoTopping!）
-- 版本：1.0.4
 - 作者：[@RASxLOCK](https://github.com/RASxLOCK)
-- 最低 Android：8.0（API 26）
 - 适配框架：LSPosed API 101
 
 > LSPosed 从 v2.0.1 开始完整支持 libxposed API 101；API 102 是 v2.1.0 才加入的。因此这个包匹配 2.0.1（7639）。
@@ -24,9 +23,7 @@
 
 默认是“单击改为双击”。在应用内切换后会立即写入 LSPosed 远程配置，Hook 每次调用都会重新读取，因此不需要重启系统界面。
 
-界面使用 **Miuix 0.9.3**，模式选择使用 `RadioButtonPreference`，不是两个独立开关，避免出现两个模式同时选中或同时关闭的状态。状态卡用“已激活 / 未激活”表示状态：已激活显示绿色勾，未激活显示红色叉；已激活时卡片副标题显示宿主 LSPosed 的版本（例如 `LSPosed 2.0.1 (7639)`），切换模式时会触发一次开关触觉反馈。大标题与状态卡之间留有更大的间距。选中的选项标题和注释都变为强调色，勾选标记在右侧，标题与注释左对齐。顶部使用本地化应用名作为居左的大标题，应用界面会自动切换中英文。页面底部显示可点击的 GitHub 图标和作者 `@RASxLOCK`。
-
-应用图标使用需求中的图 2，源图保留在 `art/icon-source.jpg`。
+界面使用 **Miuix 0.9.3**，app原图保留在 `art/icon-source.jpg`。
 
 ## 原理
 
