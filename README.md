@@ -1,6 +1,6 @@
 # 不许起飞! / NoTopping!
 
-适配 **澎湃 OS 3 / HyperOS 3** 的 LSPosed 模块，用来控制“点击状态栏回到顶部”。
+适配 **澎湃 OS 3 / HyperOS 3及以上** 的 LSPosed 模块，用来控制“点击状态栏回到顶部”。
 
 本工程使用 **libxposed API 101（legacy API）**，面向 LSPosed **2.0.1（7639）/ API 101** 及更新版本。它**不是** API 102 模块，也不是旧式 XposedBridge 82/93 模块。
 
