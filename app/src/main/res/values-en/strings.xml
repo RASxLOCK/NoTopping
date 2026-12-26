@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoTopping!</string>
+    <string name="app_description">Control HyperOS status-bar tap-to-scroll-to-top: disable it completely or require a double tap. Built for LSPosed API 101.</string>
+
+    <string name="status_activated">Activated</string>
+    <string name="status_inactive">Not activated</string>
+    <string name="status_host_fallback">LSPosed</string>
+    <string name="status_hint_not_connected">Make sure the module is enabled in LSPosed and scoped to System UI.</string>
+    <string name="status_hint_no_prefs">Could not read remote preferences. Restart System UI and reopen this app.</string>
+
+    <string name="section_options">Option</string>
+    <string name="option_block_all_title">Disable completely</string>
+    <string name="option_block_all_summary">Neither a single tap nor a double tap scrolls to top.</string>
+    <string name="option_double_tap_title">Require a double tap</string>
+    <string name="option_double_tap_summary">Single taps do nothing; only a double tap scrolls to top.</string>
+
+    <string name="section_notes">Notes</string>
+    <string name="notes_text">After enabling the module, restart System UI or the device so the hook can load. After that, switching modes takes effect immediately.</string>
+    <string name="write_failed">Failed to save the LSPosed setting. Try again.</string>
+</resources>

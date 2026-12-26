@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">不许起飞!</string>
+    <string name="app_description">控制澎湃 OS 状态栏单击回到顶部：完全禁用，或改为仅双击触发。适配 LSPosed API 101。</string>
+
+    <string name="status_activated">已激活</string>
+    <string name="status_inactive">未激活</string>
+    <string name="status_host_fallback">LSPosed</string>
+    <string name="status_hint_not_connected">请确认模块已在 LSPosed 中启用，作用域勾选「系统界面」。</string>
+    <string name="status_hint_no_prefs">无法读取远程配置，请重启系统界面后重新打开本应用。</string>
+
+    <string name="section_options">选项</string>
+    <string name="option_block_all_title">完全禁用</string>
+    <string name="option_block_all_summary">单击和双击状态栏都不再回到顶部</string>
+    <string name="option_double_tap_title">单击改为双击</string>
+    <string name="option_double_tap_summary">单击不再触发；只有双击才回到顶部</string>
+
+    <string name="section_notes">说明</string>
+    <string name="notes_text">首次启用模块后，需要重启系统界面或设备让 Hook 生效；之后切换选项会实时生效。</string>
+    <string name="write_failed">写入 LSPosed 配置失败，请重试</string>
+</resources>
