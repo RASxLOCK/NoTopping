@@ -1,6 +1,7 @@
+<img width="1600" height="1600" alt="六花拿Windows版禁和弹出emoji" src="https://github.com/user-attachments/assets/1671f976-4dc0-42ce-9daf-93f7b967f955" />
+
 # 不许起飞! / NoTopping!
 
-<img width="1600" height="1600" alt="六花拿Windows版禁和弹出emoji" src="https://github.com/user-attachments/assets/0000a832-f471-42ce-9fed-3f7b6657e978" />
 适配 **澎湃 OS 3 / HyperOS 3及以上** 的 LSPosed 模块，用来控制“点击状态栏回到顶部”。
 
 本工程使用 **libxposed API 101（legacy API）**，面向 LSPosed **2.0.1（7639）/ API 101** 及更新版本。它**不是** API 102 模块，也不是旧式 XposedBridge 82/93 模块。
